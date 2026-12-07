@@ -1,5 +1,10 @@
 # ChosProxy
 
+Quería tener un sitio donde poder ver qué ocurre por detrás cuando una web manda una petición. La idea de ChosProxy es juntar un proxy HTTP/HTTPS, un historial de tráfico y herramientas para trabajar con peticiones y respuestas en un mismo programa.
+
+Puedes interceptar tráfico, inspeccionarlo, editar peticiones y volver a enviarlas en tus propios labs. Está hecho con Rust, Tauri y React. Lo estoy planteando como una herramienta para aprender y hacer pruebas autorizadas, no para tocar webs ajenas sin permiso.
+
+
 **Un entorno local para inspeccionar, modificar y entender el tráfico de aplicaciones web.**
 
 ChosProxy combina un proxy HTTP(S) con herramientas de pruebas de seguridad. Utiliza un motor Rust y una interfaz Tauri + React, con código, diseño e identidad propios.
