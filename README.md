@@ -13,6 +13,10 @@ ChosProxy combina un proxy HTTP(S) con herramientas de pruebas de seguridad. Uti
 
 > Utilízalo con sistemas propios o con autorización expresa: laboratorios locales, CTF, entornos de desarrollo y pruebas acordadas. Consulta [SECURITY.md](SECURITY.md).
 
+## Por dónde empezaría
+
+Si estás depurando una web tuya, empieza con una visita de prueba y usa el historial para seguir qué llegó al servidor y qué devolvió. A mí me ayuda mirar método, ruta, estado y cuerpo en el mismo sitio. La guía de desarrollo está enlazada más abajo si quieres entender cómo se reparten la interfaz y el motor.
+
 ## Estado y alcance
 
 Proyecto en desarrollo. El repositorio incluye herramientas de análisis, automatización e integración; la [hoja de ruta](ROADMAP.md) recoge su evolución. El listado de funciones describe el código documentado y no sustituye las comprobaciones en cada plataforma.
